@@ -200,18 +200,17 @@ Patient_Readmission_ML_Case_Study/
 │
 ├── README.md
 │
-├── notebook/
-│   ├── README.md
+├── notebook/ data processing
 │   └── Readmission_Notebook_Charlotte_Turya_corrected.ipynb
 │
-├── report/
+├── final report
 │   └── Patient_Readmission_Report.pdf
 │
-├── images/
-│   └── model_evaluation.png
+├── project planning/
+│   └── pipeline.png
 │
-└── data/
-    └── README.md
+└── data description and raw data
+    └── Project brief and Expanded_Patient_Readmission_Data_(1)
 ```
 
 ## Future Improvements
